@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgroStar - Food for Everyone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🌾 AgroStar</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <button id="loginBtn">Login</button>
+        <button id="registerBtn">Register</button>
+        <button id="cartBtn">Cart (<span id="cartCount">0</span>)</button>
+        <button id="logoutBtn" hidden>Logout</button>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h1>Good Food at Low Prices</h1>
+
+        <h2>Food for Everyone ❤️</h2>
+
+        <p>
+            Connecting farmers directly with families.
+            Fresh agricultural products at affordable prices.
+        </p>
+
+        <a href="#products" class="shop-button">
+            Shop Now
+        </a>
+    </div>
+</section>
+
+<section class="features">
+    <div>
+        <h3>🌱 Direct from Farmers</h3>
+        <p>Buy agricultural products directly from producers.</p>
+    </div>
+
+    <div>
+        <h3>💰 Affordable Prices</h3>
+        <p>Quality food at reasonable prices.</p>
+    </div>
+
+    <div>
+        <h3>❤️ Food for Everyone</h3>
+        <p>Making essential food accessible to families.</p>
+    </div>
+</section>
+
+<section id="products">
+    <h2>Our Products</h2>
+
+    <div class="search-area">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+        >
+
+        <select id="categoryFilter">
+            <option value="">All Categories</option>
+            <option value="Grains">Grains</option>
+            <option value="Vegetables">Vegetables</option>
+            <option value="Fruits">Fruits</option>
+            <option value="Dairy">Dairy</option>
+        </select>
+
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="productList" class="product-container"></div>
+</section>
+
+<section id="about">
+    <h2>About AgroStar</h2>
+
+    <p>
+        AgroStar is a platform designed to connect farmers
+        directly with consumers. Our mission is to reduce
+        unnecessary middle costs and make nutritious food
+        affordable for everyone.
+    </p>
+
+    <h3>Our Motto</h3>
+
+    <h2>Good Food at Low Prices – Food for Everyone.</h2>
+</section>
+
+<section id="authSection" class="modal" hidden>
+    <div class="modal-content">
+        <button class="close-btn" id="closeAuth">×</button>
+
+        <h2 id="authTitle">Login</h2>
+
+        <form id="authForm">
+            <input
+                id="nameInput"
+                placeholder="Your name"
+                autocomplete="name"
+                hidden
+            >
+
+            <input
+                id="emailInput"
+                type="email"
+                placeholder="Email address"
+                autocomplete="email"
+                required
+            >
+
+            <input
+                id="passwordInput"
+                type="password"
+                placeholder="Password (minimum 8 characters)"
+                autocomplete="current-password"
+                required
+            >
+
+            <button type="submit" id="authSubmit">Login</button>
+        </form>
+
+        <p id="authMessage"></p>
+    </div>
+</section>
+
+<section id="cartSection" class="modal" hidden>
+    <div class="modal-content">
+        <button class="close-btn" id="closeCart">×</button>
+
+        <h2>Your Shopping Cart</h2>
+
+        <div id="cartItems"></div>
+
+        <h3>Total: ₹<span id="cartTotal">0</span></h3>
+
+        <textarea
+            id="addressInput"
+            placeholder="Enter your delivery address"
+        ></textarea>
+
+        <select id="paymentMethod">
+            <option value="COD">Cash on Delivery</option>
+            <option value="UPI">UPI (payment integration required)</option>
+        </select>
+
+        <button id="checkoutBtn">Place Order</button>
+
+        <p id="cartMessage"></p>
+    </div>
+</section>
+
+<footer>
+    <h2>🌾 AgroStar</h2>
+
+    <p>Good Food at Low Prices – Food for Everyone.</p>
+
+    <p>© 2026 AgroStar. All Rights Reserved.</p>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
