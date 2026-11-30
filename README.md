@@ -1,9 +1,9 @@
 🌱 AgroStar – Smart Agriculture Platform
 🌐 Live Website
 
-🚀 GitHub Pages: https://shabnam05ae-hub.github.io/Agrostar/
+🚀 Visit Our Live Website: AgroStar – Live Demo
 
-🚀 Render: https://agrostar.onrender.com
+GitHub Pages: https://shabnam05ae-hub.github.io/Agrostar/
 
 📌 About the Project
 
@@ -16,25 +16,17 @@ Easy navigation
 Agriculture-focused platform
 Online accessibility
 🛠️ Technologies Used
-
 Frontend
-
 HTML
 CSS
 JavaScript
-
 Backend
-
 Node.js
-
 Database
-
 MySQL
-
 Deployment
-
-GitHub Pages
 Render
+GitHub Pages
 ⚙️ Backend
 
 Node.js is used to handle server-side operations, application logic, and communication between the frontend and MySQL database.
@@ -44,29 +36,27 @@ Node.js is used to handle server-side operations, application logic, and communi
 MySQL is used for database management and storing application data.
 
 🚀 Installation and Setup
-Clone the repository:
+1. Clone the repository
 bash
 git clone https://github.com/shabnam05ae/AgroStar.git
 
-Navigate to the project directory:
+2. Navigate to the project directory
 bash
 cd AgroStar
 
-Install dependencies:
+3. Install dependencies
 bash
 npm install
 
-Start the application:
+4. Start the application
 bash
 npm start
 
 🌍 Deployment
 
-The AgroStar project is deployed online.
+The AgroStar project is deployed using Render.
 
-Live Website: https://shabnam05ae-hub.github.io/Agrostar/
-
-Render URL: https://agrostar.onrender.com
+Live Website: https://agrostar.onrender.com
 
 👩‍💻 Developer
 
