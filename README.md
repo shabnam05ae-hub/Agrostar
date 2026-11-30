@@ -14,15 +14,23 @@ Easy navigation
 Agriculture-focused platform
 Online accessibility
 🛠️ Technologies Used
+
 Frontend
+
 HTML
 CSS
 JavaScript
+
 Backend
+
 Node.js
+
 Database
+
 MySQL
+
 Deployment
+
 Render
 ⚙️ Backend
 
