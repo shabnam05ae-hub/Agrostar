@@ -1,11 +1,13 @@
 🌱 AgroStar – Smart Agriculture Platform
+🌐 Live Website
+
+🚀 GitHub Pages: https://shabnam05ae-hub.github.io/Agrostar/
+
+🚀 Render: https://agrostar.onrender.com
+
 📌 About the Project
 
 AgroStar is a web-based smart agriculture platform designed to provide users with an accessible and user-friendly experience.
-
-🌐 Live Demo
-
-🚀 Live Website: https://agrostar.onrender.com
 
 ✨ Features
 User-friendly interface
@@ -31,6 +33,7 @@ MySQL
 
 Deployment
 
+GitHub Pages
 Render
 ⚙️ Backend
 
@@ -59,9 +62,11 @@ npm start
 
 🌍 Deployment
 
-The AgroStar project is deployed on Render.
+The AgroStar project is deployed online.
 
-Live URL: https://agrostar.onrender.com
+Live Website: https://shabnam05ae-hub.github.io/Agrostar/
+
+Render URL: https://agrostar.onrender.com
 
 👩‍💻 Developer
 
@@ -75,4 +80,4 @@ GitHub Profile: https://github.com/shabnam05ae
 
 This project is created for educational and development purposes.
 
-⭐ If you like this project, don't forget to give the repository a star!
+⭐ If you like this project, don't forget to give it a star!
